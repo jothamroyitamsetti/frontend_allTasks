@@ -1,0 +1,48 @@
+<nav class="bg-gray-800 text-white px-6 py-3 shadow-md">
+  <ul class="flex gap-6 items-center">
+
+    <li>
+      <a 
+        routerLink="" 
+        routerLinkActive="text-blue-500 border-b-2 border-blue-500"
+        [routerLinkActiveOptions]="{ exact: true }"
+        class="text-sm font-medium hover:text-blue-400 transition duration-200 pb-1"
+      >
+        Home
+      </a>
+    </li>
+
+    <li>
+      <a 
+        routerLink="product" 
+        routerLinkActive="text-blue-500 border-b-2 border-blue-500"
+        class="text-sm font-medium hover:text-blue-400 transition duration-200 pb-1"
+      >
+        Products
+      </a>
+    </li>
+
+    <li>
+      <a 
+        routerLink="electronics" 
+        routerLinkActive="text-blue-500 border-b-2 border-blue-500"
+        class="text-sm font-medium hover:text-blue-400 transition duration-200 pb-1"
+      >
+        Electronics
+      </a>
+    </li>
+
+    <li>
+      <a 
+        routerLink="about" 
+        routerLinkActive="text-blue-500 border-b-2 border-blue-500"
+        class="text-sm font-medium hover:text-blue-400 transition duration-200 pb-1"
+      >
+        About
+      </a>
+    </li>
+
+  </ul>
+</nav>
+
+<router-outlet></router-outlet>

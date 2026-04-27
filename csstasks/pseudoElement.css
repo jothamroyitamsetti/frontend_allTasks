@@ -1,0 +1,32 @@
+/* BEFORE */
+/* .para::before {
+    content: "🔥 ";
+} */
+
+/* AFTER */
+.para::after {
+    content: " ✔";
+}
+
+/* FIRST LETTER */
+/* .para::first-letter {
+    font-size: 40px;
+    color: red;
+} */
+
+.para:hover::first-letter {
+    font-size: 60px;
+    color: red;
+}
+
+
+
+/* FIRST LINE */
+.para::first-line {
+    color: blue;
+}
+
+/* SELECTION */
+::selection {
+    background-color: yellow;
+}

@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+div{
+
+    height: 500px;
+    width: 500px;
+    border: 2px solid red;
+    position: relative;
+    margin: 100px auto;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+    position: absolute;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Common style for all boxes */
+.box{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    border: 2px solid black;
+}
+
+/* Individual boxes */
+#one{
+    background-color: red;
+    top: 20px;
+    left: 20px;
+    z-index: 2;
+}
+
+#two{
+    background-color: green;
+    top: 40px;
+    left: 40px;
+    z-index: 4;
+}
+
+#three{
+    background-color: blue;
+    top: 80px;
+    left: 80px;
+    z-index: 5;
+}
+
+#one:hover{
+    z-index: 20;
+}
+
+#two:hover{
+    z-index: 15;
+}

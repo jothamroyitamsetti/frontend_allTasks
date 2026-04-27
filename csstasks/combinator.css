@@ -1,0 +1,38 @@
+
+.biryani > li {
+    color: orange;
+}
+
+.biryani li li {
+    color: black;
+}
+
+
+
+/* Paneer (last child) */
+.biryani > li:last-child {
+    color: cyan;
+}
+
+
+
+.jet > li{
+    color:orange;
+
+}
+
+
+
+
+/* h1 ~ ul.lassi > li { */
+    /* color: green;
+} */
+
+ .lassi> li{
+    color: green;
+ }
+
+/* Nested sugar items */
+.lassi li li {
+    color: brown;
+}
